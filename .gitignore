@@ -1,0 +1,8 @@
+.index/
+.venv/
+__pycache__/
+*.pem
+.env*
+*.sqlite*
+*.json
+*.csv

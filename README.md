@@ -69,3 +69,7 @@ python -m unittest test_cli
 Tests run offline. For a [data issue](https://github.com/derick6/mitnc-fyi/issues), include the public repository URL, default-branch commit SHA, root file path and the UTC time you checked. Never include tokens or private files.
 
 The [reference text](collector/reference/MITNC-1.0.txt) comes from [The Shop at c60939f](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE). It serves as a comparison fixture. This independent tracker makes no legal determination about a project.
+
+## License
+
+This project is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).

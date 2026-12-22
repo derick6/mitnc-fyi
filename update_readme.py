@@ -174,13 +174,16 @@ def markdown(s):
     top = s["top"]
     stars = sum(r["stars"] for r in top)
     lines = [
-        '<a href="https://mitnc.fyi/"><picture>',
+        # A standalone opening tag keeps the entire picture in one GFM HTML block.
+        '<a href="https://mitnc.fyi/">',
+        '<picture>',
         '  <source media="(max-width: 620px)" srcset="assets/board-compact.svg">',
         f'  <img src="assets/board.svg" width="100%" alt="MITNC.fyi GitHub license tracker. '
         f'{s["count"]:,} repositories, {s["owners"]:,} owners, '
         f'{s["stars"]:,} stars, {s["migrated"]:,} migrations, {s["left"]:,} former adopters. '
         f'{sum(s["bins"]):,} adoptions in 24 hours.">',
-        '</picture></a>',
+        '</picture>',
+        '</a>',
         "",
         '<p align="center"><a href="https://mitnc.fyi/"><b>Explore all repositories ↗</b></a> &nbsp; · &nbsp; '
         '<a href="https://mitnc.fyi/zh/">中文看板</a> &nbsp; · &nbsp; '

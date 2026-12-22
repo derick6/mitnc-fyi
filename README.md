@@ -1,8 +1,10 @@
 <!-- snapshot:start -->
-<a href="https://mitnc.fyi/"><picture>
+<a href="https://mitnc.fyi/">
+<picture>
   <source media="(max-width: 620px)" srcset="assets/board-compact.svg">
   <img src="assets/board.svg" width="100%" alt="MITNC.fyi GitHub license tracker. 11,324 repositories, 2,390 owners, 145,545 stars, 6,258 migrations, 199 former adopters. 4,090 adoptions in 24 hours.">
-</picture></a>
+</picture>
+</a>
 
 <p align="center"><a href="https://mitnc.fyi/"><b>Explore all repositories ↗</b></a> &nbsp; · &nbsp; <a href="https://mitnc.fyi/zh/">中文看板</a> &nbsp; · &nbsp; <a href="https://mitnc.fyi/about/">Methodology</a> &nbsp; · &nbsp; <a href="https://mitnc.fyi/api/v1.json">JSON</a> &nbsp; · &nbsp; <a href="#developer-tools">Developer tools ↓</a></p>
 

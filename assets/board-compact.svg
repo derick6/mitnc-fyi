@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 506 636" width="506" height="636">
-<title>MITNC.fyi · 11,324 verified repositories</title>
-<desc>Current adopters by hour, oldest first: 391, 196, 309, 390, 360, 186, 137, 158, 187, 193, 152, 228, 144, 197, 174, 62, 94, 29, 37, 79, 40, 98, 137, 112.</desc>
+<title>MITNC.fyi · 13,926 verified repositories</title>
+<desc>Current adopters by hour, oldest first: 88, 100, 104, 119, 97, 358, 64, 165, 88, 233, 57, 84, 107, 117, 19, 6, 8, 77, 91, 21, 109, 46, 60, 122.</desc>
 <defs>
   <linearGradient id="base" x2="1" y2="1">
     <stop stop-color="#202939"/><stop offset="1" stop-color="#0d131e"/>
@@ -24,7 +24,7 @@
 </g>
 <text x="93" y="50" font-size="30">MITNC.fyi</text>
 
-<text x="466" y="48" text-anchor="end" class="label">2026-12-22 02:34 UTC</text>
+<text x="466" y="48" text-anchor="end" class="label">2026-12-23 05:59 UTC</text>
 <text x="40" y="119" class="cap">VERIFIED REPOSITORIES</text>
 <g transform="translate(40 140) scale(1.0000 1)">
 <g transform="translate(0 0)">
@@ -34,13 +34,13 @@
 </g>
 <g transform="translate(74 0)">
   <rect width="67" height="92" rx="8" fill="url(#tile)" stroke="#47505d"/>
-  <text x="33.5" y="73" text-anchor="middle" font-size="76" fill="#ffcf51">1</text>
+  <text x="33.5" y="73" text-anchor="middle" font-size="76" fill="#ffcf51">3</text>
   <path d="M0 46H67" stroke="#0d121a" stroke-width="3"/>
 </g>
 <text x="147" y="75" font-size="68" fill="#ffcb47">,</text>
 <g transform="translate(176 0)">
   <rect width="67" height="92" rx="8" fill="url(#tile)" stroke="#47505d"/>
-  <text x="33.5" y="73" text-anchor="middle" font-size="76" fill="#ffcf51">3</text>
+  <text x="33.5" y="73" text-anchor="middle" font-size="76" fill="#ffcf51">9</text>
   <path d="M0 46H67" stroke="#0d121a" stroke-width="3"/>
 </g>
 <g transform="translate(250 0)">
@@ -50,39 +50,39 @@
 </g>
 <g transform="translate(324 0)">
   <rect width="67" height="92" rx="8" fill="url(#tile)" stroke="#47505d"/>
-  <text x="33.5" y="73" text-anchor="middle" font-size="76" fill="#ffcf51">4</text>
+  <text x="33.5" y="73" text-anchor="middle" font-size="76" fill="#ffcf51">6</text>
   <path d="M0 46H67" stroke="#0d121a" stroke-width="3"/>
 </g>
 </g>
 <g transform="translate(-490 160)">
 <text x="530" y="119" class="cap">ADOPTIONS / HOUR</text>
-<text x="960" y="120" text-anchor="end" font-size="23">4,090 in 24h</text>
+<text x="960" y="120" text-anchor="end" font-size="23">2,340 in 24h</text>
 <path d="M530 144H956 M530 182H956" stroke="#364350" stroke-dasharray="4 5"/>
 <path d="M530 220H956" stroke="#51616f"/>
-<rect x="530" y="144.00" width="12" height="76.00" rx="2" fill="#ffcc51"/>
-<rect x="548" y="181.90" width="12" height="38.10" rx="2" fill="#66daca"/>
-<rect x="566" y="159.94" width="12" height="60.06" rx="2" fill="#66daca"/>
-<rect x="584" y="144.19" width="12" height="75.81" rx="2" fill="#66daca"/>
-<rect x="602" y="150.03" width="12" height="69.97" rx="2" fill="#66daca"/>
-<rect x="620" y="183.85" width="12" height="36.15" rx="2" fill="#66daca"/>
-<rect x="638" y="193.37" width="12" height="26.63" rx="2" fill="#66daca"/>
-<rect x="656" y="189.29" width="12" height="30.71" rx="2" fill="#66daca"/>
-<rect x="674" y="183.65" width="12" height="36.35" rx="2" fill="#66daca"/>
-<rect x="692" y="182.49" width="12" height="37.51" rx="2" fill="#66daca"/>
-<rect x="710" y="190.46" width="12" height="29.54" rx="2" fill="#66daca"/>
-<rect x="728" y="175.68" width="12" height="44.32" rx="2" fill="#66daca"/>
-<rect x="746" y="192.01" width="12" height="27.99" rx="2" fill="#66daca"/>
-<rect x="764" y="181.71" width="12" height="38.29" rx="2" fill="#66daca"/>
-<rect x="782" y="186.18" width="12" height="33.82" rx="2" fill="#66daca"/>
-<rect x="800" y="207.95" width="12" height="12.05" rx="2" fill="#66daca"/>
-<rect x="818" y="201.73" width="12" height="18.27" rx="2" fill="#66daca"/>
-<rect x="836" y="214.36" width="12" height="5.64" rx="2" fill="#66daca"/>
-<rect x="854" y="212.81" width="12" height="7.19" rx="2" fill="#66daca"/>
-<rect x="872" y="204.64" width="12" height="15.36" rx="2" fill="#66daca"/>
-<rect x="890" y="212.23" width="12" height="7.77" rx="2" fill="#66daca"/>
-<rect x="908" y="200.95" width="12" height="19.05" rx="2" fill="#66daca"/>
-<rect x="926" y="193.37" width="12" height="26.63" rx="2" fill="#66daca"/>
-<rect x="944" y="198.23" width="12" height="21.77" rx="2" fill="#66daca"/>
+<rect x="530" y="201.32" width="12" height="18.68" rx="2" fill="#66daca"/>
+<rect x="548" y="198.77" width="12" height="21.23" rx="2" fill="#66daca"/>
+<rect x="566" y="197.92" width="12" height="22.08" rx="2" fill="#66daca"/>
+<rect x="584" y="194.74" width="12" height="25.26" rx="2" fill="#66daca"/>
+<rect x="602" y="199.41" width="12" height="20.59" rx="2" fill="#66daca"/>
+<rect x="620" y="144.00" width="12" height="76.00" rx="2" fill="#ffcc51"/>
+<rect x="638" y="206.41" width="12" height="13.59" rx="2" fill="#66daca"/>
+<rect x="656" y="184.97" width="12" height="35.03" rx="2" fill="#66daca"/>
+<rect x="674" y="201.32" width="12" height="18.68" rx="2" fill="#66daca"/>
+<rect x="692" y="170.54" width="12" height="49.46" rx="2" fill="#66daca"/>
+<rect x="710" y="207.90" width="12" height="12.10" rx="2" fill="#66daca"/>
+<rect x="728" y="202.17" width="12" height="17.83" rx="2" fill="#66daca"/>
+<rect x="746" y="197.28" width="12" height="22.72" rx="2" fill="#66daca"/>
+<rect x="764" y="195.16" width="12" height="24.84" rx="2" fill="#66daca"/>
+<rect x="782" y="215.97" width="12" height="4.03" rx="2" fill="#66daca"/>
+<rect x="800" y="218.73" width="12" height="1.27" rx="2" fill="#66daca"/>
+<rect x="818" y="218.30" width="12" height="1.70" rx="2" fill="#66daca"/>
+<rect x="836" y="203.65" width="12" height="16.35" rx="2" fill="#66daca"/>
+<rect x="854" y="200.68" width="12" height="19.32" rx="2" fill="#66daca"/>
+<rect x="872" y="215.54" width="12" height="4.46" rx="2" fill="#66daca"/>
+<rect x="890" y="196.86" width="12" height="23.14" rx="2" fill="#66daca"/>
+<rect x="908" y="210.23" width="12" height="9.77" rx="2" fill="#66daca"/>
+<rect x="926" y="207.26" width="12" height="12.74" rx="2" fill="#66daca"/>
+<rect x="944" y="194.10" width="12" height="25.90" rx="2" fill="#66daca"/>
 <text x="530" y="245" class="tick">−24h</text>
 <text x="743" y="245" class="tick" text-anchor="middle">−12h</text>
 <text x="956" y="245" class="tick" text-anchor="end">Snapshot</text>
@@ -90,21 +90,21 @@
 <g transform="translate(40 442)">
   <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M17 4q6 3 0 6 M18 15q4 1 4 6" fill="none" stroke="#72dac9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <text x="35" y="19" class="label">Owners</text>
-  <text y="64" font-size="38">2,390</text>
+  <text y="64" font-size="38">3,072</text>
 </g>
 <g transform="translate(275 442)">
   <path d="M12 2l3 6.5 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1Z" fill="none" stroke="#ffcf51" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <text x="35" y="19" class="label">GitHub stars</text>
-  <text y="64" font-size="38">145,545</text>
+  <text y="64" font-size="38">223,410</text>
 </g>
 <g transform="translate(40 542)">
   <path d="M3 7h18l-5-5 M21 17H3l5 5" fill="none" stroke="#92b9ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <text x="35" y="19" class="label">Migrations</text>
-  <text y="64" font-size="38">6,258</text>
+  <text y="64" font-size="38">7,434</text>
 </g>
 <g transform="translate(275 542)">
   <path d="M9 5l-6 6 6 6 M3 11h11q7 0 7 8" fill="none" stroke="#fc9b85" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <text x="35" y="19" class="label">Former adopters</text>
-  <text y="64" font-size="38">199</text>
+  <text y="64" font-size="38">430</text>
 </g>
 </svg>
